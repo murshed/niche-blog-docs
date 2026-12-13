@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ site.title }}: theme and PRO plugin</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="assets/css/docs.css">
+<script>try{var t=localStorage.getItem('nbd-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <button class="menu" id="menu" type="button" aria-label="Open navigation">Menu</button>
+  <a class="brand" href="#top"><span class="logo"></span>Niche Blog <em>Docs</em></a>
+  <span class="vers"><b>Theme {{ site.theme_version }}</b><b class="p">PRO {{ site.pro_version }}</b></span>
+  <input id="q" type="search" placeholder="Search the docs..." aria-label="Search the docs">
+  <button class="mode" id="mode" type="button" aria-label="Toggle dark mode">Dark</button>
+</header>
+<div class="wrap">
+  <nav class="left" id="left" aria-label="Documentation"></nav>
+  <main id="top">
+    <article class="doc" id="doc">
+{{ content }}
+    </article>
+    <footer>Niche Blog is made by <a href="https://fahimm.com/" target="_blank" rel="noopener">Fahim Murshed</a>. This page documents theme {{ site.theme_version }} and PRO plugin {{ site.pro_version }}.</footer>
+  </main>
+  <aside class="right" id="right" aria-label="On this page"></aside>
+</div>
+<script src="assets/js/docs.js"></script>
+</body>
+</html>

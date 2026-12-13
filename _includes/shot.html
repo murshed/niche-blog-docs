@@ -1,0 +1,1 @@
+{% assign s = site.data.shots[include.id] %}<figure class="shot"><img src="screenshots/{{ include.id }}.png" alt="{{ s.caption }}" loading="lazy" onerror="this.parentNode.classList.add('missing')"><div class="ph"><strong>{{ s.caption }}</strong><span>Screenshot to add: <code>screenshots/{{ include.id }}.png</code></span></div><figcaption>{{ s.caption }}</figcaption></figure>

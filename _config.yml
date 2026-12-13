@@ -1,0 +1,15 @@
+title: Niche Blog Documentation
+description: One-page documentation and tutorials for the Niche Blog WordPress theme and the Niche Blog PRO plugin.
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+theme_version: "1.6.2"
+pro_version: "1.0.2"
+exclude:
+  - README.md
+  - screenshots/README.md
+  - Gemfile
+  - vendor

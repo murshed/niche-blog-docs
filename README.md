@@ -54,25 +54,26 @@ The page has a searchable sidebar, a dark mode toggle and a layout that works on
 
 ## Repository layout
 
+The site is a standard [Jekyll](https://jekyllrb.com/) site, which GitHub Pages builds by itself. There is nothing to install or build locally.
+
 ```
-index.html        The finished page that GitHub Pages serves
-template.html     Source of the page, with {{shot:name}} screenshot markers
-build.py          Builds index.html from template.html
-shots.json        List of screenshot names and captions
-screenshots/      PNG screenshots, plus README.md with the exact file names
-.nojekyll         Tells GitHub Pages to serve the files as they are
+index.md              The documentation (Markdown)
+_layouts/default.html Page layout: top bar, left menu, "on this page" list
+_includes/shot.html   Screenshot figure with a placeholder fallback
+_data/shots.yml       Screenshot names and captions
+_config.yml           Site settings and version numbers
+assets/css/docs.css   Styles (light and dark)
+assets/js/docs.js     Menu, search, dark mode toggle
+screenshots/          PNG screenshots, plus README.md with the exact file names
 ```
 
 ## Editing the docs
 
-1. Edit `template.html`.
-2. Run the build:
-   ```bash
-   python3 build.py
-   ```
-3. Commit `template.html` and the generated `index.html` together, then push to `main`.
+1. Edit `index.md`. It is plain Markdown. Use `{% include shot.html id="01-upload-theme" %}` where a screenshot belongs.
+2. Commit and push to `main`. GitHub Pages rebuilds the site in about a minute.
+3. Check the **Actions** tab for the "pages build and deployment" run if the page does not update.
 
-Do not edit `index.html` by hand. It is overwritten on every build.
+Update the version numbers in `_config.yml` when a new release ships.
 
 ## Adding screenshots
 
